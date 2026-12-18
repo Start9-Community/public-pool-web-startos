@@ -15,7 +15,7 @@ export const current = VersionInfo.of({
       "Nécessite StartOS 0.4.2 ou une version ultérieure. Met à jour Public Pool's Web vers 0.2.3. Les redirections cross-origin dans les requêtes vers l'API Axe OS sont rejetées.",
   },
   migrations: {
-    up: async ({ effects }) => { },
+    up: async ({ effects }) => {},
     down: IMPOSSIBLE,
   },
 })
